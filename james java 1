@@ -1,0 +1,11 @@
+run:
+enter first number
+12
+enter second number
+100
+addition of two numbers is:112
+subtraction of two numbers is:-88
+multiplication of two numbers is:1200
+division of two numbers is:0
+modulus of two numbers is:12
+BUILD SUCCESSFUL (total time: 24 seconds)
